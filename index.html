@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xotira o'yini</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Xotira o'yini</h1>
+    <p class="subtitle">
+        Kartalarni oching va bir xil juftlarni toping.
+    </p>
+
+    <div class="game">
+
+        <div class="score">
+            <span>Urinishlar: <span id="attempts">0</span></span>
+            <span>Topilgan: <span id="found">0</span> / 8</span>
+        </div>
+
+        <div class="cards" id="cards"></div>
+
+        <button class="restart" onclick="restartGame()">
+            Qayta boshlash
+        </button>
+
+        <div id="message"></div>
+
+    </div>
+
+    <footer>© 2026 Xotira o'yini</footer>
+
+</div>
+
+</body>
+</html>

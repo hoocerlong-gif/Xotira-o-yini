@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eafaff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #102d50;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #34536b;
+    margin-bottom: 25px;
+}
+
+.game {
+    background: #dff8ff;
+    border: 3px solid #163a5b;
+    border-radius: 20px;
+    padding: 20px;
+    width: 390px;
+    max-width: 95vw;
+    box-shadow: 5px 6px 0 #102d50;
+}
+
+.score {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #173954;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.card {
+    height: 72px;
+    background: #142746;
+    border: 2px solid #263d61;
+    border-radius: 10px;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #254b78;
+}
+
+.card.open {
+    background: white;
+    color: #142746;
+}
+
+.card.matched {
+    background: #a6f0c6;
+    color: #124b31;
+    cursor: default;
+}
+
+.restart {
+    margin-top: 22px;
+    padding: 12px 25px;
+    border: 2px solid #163a5b;
+    border-radius: 9px;
+    background: transparent;
+    color: #163a5b;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.restart:hover {
+    background: #163a5b;
+    color: white;
+}
+
+#message {
+    color: #167b49;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    margin-top: 25px;
+    color: #34536b;
+    font-size: 13px;
+}
+
+@media(max-width: 400px) {
+    .card {
+        height: 62px;
+    }
+}
