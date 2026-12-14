@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Son topish o‘yini</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+<div class="header">
+<span class="game-icon">🎯</span>
+<h1>Son topish o‘yini</h1>
+<p>Yashirin sonni topa olasizmi?</p>
+</div>
+
+<div class="game-box">
+
+<h3>Sizning taxminingiz:</h3>
+
+<div class="input-area">
+<input
+type="number"
+id="guessInput"
+placeholder="1 dan 100 gacha"
+min="1"
+max="100"
+>
+<button id="guessBtn" onclick="checkGuess()">
+Tekshirish
+</button>
+</div>
+
+<div class="result">
+<h2 id="message">
+O‘yinni boshlang! 🎮
+</h2>
+
+<p id="hint">
+Men 1 dan 100 gacha son o‘yladim.
+</p>
+</div>
+
+<div class="attempts">
+<p>Urinishlar:</p>
+<div id="dots" class="dots">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<h3 id="attemptText">Urinish: 0 / 7</h3>
+</div>
+
+<div class="history">
+<h3>📋 Sizning taxminlaringiz</h3>
+<p id="historyText">Hali taxmin kiritilmadi.</p>
+</div>
+
+<button class="restart" onclick="restartGame()">
+↻ Qayta boshlash
+</button>
+
+</div>
+
+<div class="rules">
+<h3>📌 O‘yin qoidalari</h3>
+<p>1. Men 1 dan 100 gacha son o‘ylayman.</p>
+<p>2. Sizda sonni topish uchun 7 ta urinish bor.</p>
+<p>3. Har bir urinishdan keyin maslahat beraman.</p>
+<p>4. 7 ta urinishda topolmasangiz, o‘yin tugaydi.</p>
+</div>
+
+</div>
+
+<footer>
+    <br>
+© 2026 Son topish o‘yini
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

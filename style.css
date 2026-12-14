@@ -1,0 +1,207 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #172554, #4338ca, #7c3aed);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 25px;
+}
+
+.game-container {
+width: 100%;
+max-width: 550px;
+}
+
+.header {
+text-align: center;
+color: white;
+margin-bottom: 25px;
+}
+
+.game-icon {
+font-size: 55px;
+}
+
+.header h1 {
+font-size: 32px;
+margin: 12px 0;
+}
+
+.header p {
+color: #ddd6fe;
+}
+
+.game-box {
+background: white;
+padding: 30px;
+border-radius: 25px;
+box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.game-box h3 {
+color: #312e81;
+margin-bottom: 15px;
+}
+
+.input-area {
+display: flex;
+gap: 10px;
+}
+
+input {
+width: 65%;
+padding: 15px;
+border: 2px solid #ddd6fe;
+border-radius: 12px;
+outline: none;
+font-size: 16px;
+}
+
+input:focus {
+border-color: #7c3aed;
+}
+
+button {
+cursor: pointer;
+border: none;
+border-radius: 12px;
+padding: 12px;
+font-size: 15px;
+font-weight: bold;
+}
+
+#guessBtn {
+background: #6d28d9;
+color: white;
+flex: 1;
+}
+
+#guessBtn:hover {
+background: #4c1d95;
+}
+
+.result {
+background: #f5f3ff;
+padding: 22px;
+margin-top: 25px;
+text-align: center;
+border-radius: 15px;
+}
+
+.result h2 {
+color: #5b21b6;
+font-size: 21px;
+margin-bottom: 10px;
+}
+
+.result p {
+color: #64748b;
+}
+
+.attempts {
+text-align: center;
+margin-top: 25px;
+}
+
+.dots {
+display: flex;
+justify-content: center;
+gap: 10px;
+margin: 15px 0;
+}
+
+.dots span {
+width: 18px;
+height: 18px;
+border-radius: 50%;
+background: #ddd6fe;
+}
+
+.dots span.used {
+background: #f59e0b;
+}
+
+#attemptText {
+color: #475569;
+}
+
+.history {
+margin-top: 25px;
+padding: 15px;
+background: #faf5ff;
+border-radius: 12px;
+}
+
+.history p {
+color: #64748b;
+margin-top: 10px;
+line-height: 1.6;
+}
+
+.restart {
+display: block;
+width: 100%;
+margin-top: 25px;
+background: #ede9fe;
+color: #5b21b6;
+padding: 15px;
+font-size: 16px;
+}
+
+.restart:hover {
+background: #ddd6fe;
+}
+
+.rules {
+background: white;
+padding: 25px;
+border-radius: 20px;
+margin-top: 20px;
+line-height: 2;
+}
+
+.rules h3 {
+color: #312e81;
+margin-bottom: 10px;
+}
+
+.rules p {
+color: #475569;
+font-size: 14px;
+}
+
+footer {
+text-align: center;
+color: white;
+margin-top: 25px;
+font-size: 13px;
+}
+
+@media(max-width: 450px) {
+.game-box {
+padding: 20px;
+}
+
+.header h1 {
+font-size: 25px;
+}
+
+.input-area {
+flex-direction: column;
+}
+
+input {
+width: 100%;
+}
+
+#guessBtn {
+padding: 15px;
+}
+}
